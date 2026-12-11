@@ -1,0 +1,15 @@
+# Copy this file to app.properties (same folder) and fill in your values.
+# app.properties is listed in .gitignore, so your password and key never reach GitHub.
+
+# MySQL connection. The database is created automatically on first run.
+db.url=jdbc:mysql://localhost:3306/vault_vision?createDatabaseIfNotExist=true
+db.user=root
+db.password=
+
+# Leave empty: a random key is generated and saved here on first run.
+# Back it up. If it is lost, stored customer details cannot be decrypted.
+security.master_key=
+
+# Wrong-PIN lockout
+security.max_pin_attempts=3
+security.lockout_minutes=5

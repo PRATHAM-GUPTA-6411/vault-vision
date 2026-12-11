@@ -1,0 +1,19 @@
+# Build output
+out/
+*.class
+
+# Local secrets and settings
+config/app.properties
+
+# Drivers are downloaded separately (see lib/README.md)
+lib/*.jar
+
+# IntelliJ (project files needed to open the project are kept)
+.idea/workspace.xml
+.idea/shelf/
+.idea/usage.statistics.xml
+.idea/dictionaries/
+
+# OS
+.DS_Store
+Thumbs.db
